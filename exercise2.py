@@ -9,7 +9,7 @@ def move_zeros(numbers):
     while position < len(numbers):
         numbers[position] = 0
         position = position + 1
-
+        
     return numbers
 
 print(move_zeros([0, 1, 0, 3, 12]))
